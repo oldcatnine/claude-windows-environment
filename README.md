@@ -6,8 +6,8 @@
 
 需要 Windows 11、Windows PowerShell 5.1、管理员权限，以及已安装的英语（美国）显示语言包。可在 Windows 的「设置 → 时间和语言 → 语言和区域」中查看语言包。
 
-1. 下载并解压项目，保留文件的原有目录结构。
-2. 双击 `启动图形界面.cmd`，查看当前设置。
+1. 从 [GitHub Releases](https://github.com/oldcatnine/claude-windows-environment/releases/latest) 下载 `Claude-Windows-Environment.exe`。
+2. 双击 EXE 查看当前设置。使用源码时，解压项目后双击 `启动图形界面.cmd`。
 3. 点击「启用全局设置」。Windows 提示提权时，使用同一个账户确认。
 4. 如需让 Windows 菜单切换语言，保存工作后注销并重新登录。
 5. 测试结束后点击「恢复原设置」。如需切回原显示语言，再注销并重新登录。
@@ -36,6 +36,10 @@ Windows、浏览器和代理软件可以有各自的解析路径。启用 Clash 
 .\EnvironmentSwitch.ps1 -Action Apply -SystemWide
 .\EnvironmentSwitch.ps1 -Action Restore
 ```
+
+## 从源码打包
+
+在项目目录用 Windows PowerShell 5.1 执行 `./Build-PortableExe.ps1`，单文件生成在 `dist`。EXE 内含图形界面和设置脚本，运行时使用 Windows 自带的 PowerShell，不需要旁边放脚本文件。
 
 ## 许可证
 
