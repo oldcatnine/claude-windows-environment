@@ -1,0 +1,13 @@
+# Local Windows settings and browser profiles
+/CleanIPEnvironmentSwitch/
+/Chrome/
+original.json
+original.pending
+
+# Local output
+/artifacts/
+/dist/
+/bin/
+/obj/
+*.log
+Thumbs.db
